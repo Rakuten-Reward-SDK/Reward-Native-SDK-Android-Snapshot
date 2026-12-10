@@ -3,7 +3,7 @@
   <groupId>com.rakuten.android</groupId>
   <artifactId>rewardsdknative-sps</artifactId>
   <versioning>
-    <latest>2.2.1-alpha01-snapshot</latest>
+    <latest>2.3.2-alpha01-snapshot</latest>
     <release>2.0.0-alpha09-test</release>
     <versions>
       <version>1.0.0-snapshot</version>
@@ -129,7 +129,8 @@
       <version>3.0.0-alpha04-snapshot</version>
       <version>2.1.1-alpha01-snapshot</version>
       <version>2.2.1-alpha01-snapshot</version>
+      <version>2.3.2-alpha01-snapshot</version>
     </versions>
-    <lastUpdated>20261210051303</lastUpdated>
+    <lastUpdated>20261210075002</lastUpdated>
   </versioning>
 </metadata>
