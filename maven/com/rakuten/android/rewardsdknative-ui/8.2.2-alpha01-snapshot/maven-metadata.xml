@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>com.rakuten.android</groupId>
+  <artifactId>rewardsdknative-ui</artifactId>
+  <versioning>
+    <lastUpdated>20261210051302</lastUpdated>
+    <snapshot>
+      <timestamp>20261210.051302</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>8.2.2-alpha01-snapshot</value>
+        <updated>20261210051302</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>8.2.2-alpha01-snapshot</value>
+        <updated>20261210051302</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>aar</extension>
+        <value>8.2.2-alpha01-snapshot</value>
+        <updated>20261210051302</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>8.2.2-alpha01-snapshot</version>
+</metadata>
