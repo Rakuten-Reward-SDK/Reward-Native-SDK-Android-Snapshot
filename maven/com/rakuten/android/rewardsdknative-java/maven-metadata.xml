@@ -3,7 +3,7 @@
   <groupId>com.rakuten.android</groupId>
   <artifactId>rewardsdknative-java</artifactId>
   <versioning>
-    <latest>8.1.1-alpha02-snapshot</latest>
+    <latest>8.2.2-alpha02-snapshot</latest>
     <versions>
       <version>8.0.0-alpha02-snapshot</version>
       <version>8.0.0-alpha03-snapshot</version>
@@ -54,7 +54,8 @@
       <version>8.2.2-alpha01-snapshot</version>
       <version>8.3.2-alpha01-snapshot</version>
       <version>8.1.1-alpha02-snapshot</version>
+      <version>8.2.2-alpha02-snapshot</version>
     </versions>
-    <lastUpdated>20261214091335</lastUpdated>
+    <lastUpdated>20261214092209</lastUpdated>
   </versioning>
 </metadata>
