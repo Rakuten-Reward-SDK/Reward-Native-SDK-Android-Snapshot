@@ -3,21 +3,21 @@
   <groupId>com.rakuten.android</groupId>
   <artifactId>rewardsdknative-common</artifactId>
   <versioning>
-    <lastUpdated>20260914024851</lastUpdated>
+    <lastUpdated>20261214092804</lastUpdated>
     <snapshot>
-      <timestamp>20260914.024851</timestamp>
-      <buildNumber>2</buildNumber>
+      <timestamp>20261214.092804</timestamp>
+      <buildNumber>3</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
         <value>2.1.0-alpha02-snapshot</value>
-        <updated>20260914024851</updated>
+        <updated>20261214092804</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>aar</extension>
         <value>2.1.0-alpha02-snapshot</value>
-        <updated>20260914024851</updated>
+        <updated>20261214092804</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
